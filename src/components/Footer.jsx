@@ -9,9 +9,9 @@ import {
   MessageCircle
 } from 'lucide-react'
 
-function Footer() {
-  const year = new Date().getFullYear()
+const currentYear = new Date().getFullYear()
 
+function Footer() {
   const links = [
     ['Home', '#home'],
     ['About Us', '#about'],
@@ -70,7 +70,7 @@ function Footer() {
               </p>
 
               <div className="orbit-footer-socials">
-                <a href="https://www.facebook.com/" target="_blank" rel="noreferrer">f</a>
+                <a href="https://www.facebook.com/people/UiUX-Designer/100079912610596/" target="_blank" rel="noreferrer">f</a>
                 <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">ig</a>
                 <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">in</a>
                 <a href="https://wa.me/918512074075" target="_blank" rel="noreferrer">wa</a>
@@ -139,7 +139,7 @@ function Footer() {
         {/* Bottom Bar */}
         <div className="orbit-footer-bottom">
           <p>
-            © {year} <strong>AI Orbit Solution</strong>. All rights reserved.
+            © {currentYear} <strong>AI Orbit Solution</strong>. All rights reserved.
           </p>
 
           <span>Designed to help your business grow.</span>

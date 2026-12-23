@@ -13,6 +13,7 @@ function Header() {
     { name: 'Portfolio', href: '#portfolio' },
     { name: 'Pricing', href: '#pricing' },
     { name: 'Contact', href: '#contact' },
+    { name: 'Academy', href: '/academy', route: true },
   ]
 
   return (
@@ -40,12 +41,21 @@ function Header() {
             <ul className="nav-links">
               {navLinks.map((link) => (
                 <li key={link.name}>
-                  <a
-                    href={link.href}
-                    onClick={() => setMenuOpen(false)}
-                  >
-                    {link.name}
-                  </a>
+                  {link.route ? (
+                    <Link
+                      to={link.href}
+                      onClick={() => setMenuOpen(false)}
+                    >
+                      {link.name}
+                    </Link>
+                  ) : (
+                    <a
+                      href={link.href}
+                      onClick={() => setMenuOpen(false)}
+                    >
+                      {link.name}
+                    </a>
+                  )}
                 </li>
               ))}
             </ul>
