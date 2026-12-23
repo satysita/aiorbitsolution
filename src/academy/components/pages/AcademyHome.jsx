@@ -1,254 +1,203 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import "../styles/AcademyNavbar.css";
+import {
+  ArrowRight, Award, BookOpen, BriefcaseBusiness, CheckCircle2,
+  Code2, GraduationCap, Lightbulb, Monitor, Palette, Rocket,
+  Target, Users, Megaphone, MessageCircle, Laptop, Globe,
+  TrendingUp, HeartHandshake, Star
+} from "lucide-react";
+import "../styles/AcademyHome.css";
 
 const courses = [
-  {
-    icon: "💻",
-    title: "Website Designing",
-    description: "Learn HTML, CSS, Responsive Design, UI/UX and Figma.",
-    duration: "2 Months",
-    slug: "website-designing",
-  },
-  {
-    icon: "⚡",
-    title: "Web Development",
-    description: "Learn JavaScript, React, WordPress and Live Projects.",
-    duration: "4 Months",
-    slug: "web-development",
-  },
-  {
-    icon: "🎨",
-    title: "Graphic Designing",
-    description: "Learn Canva, Photoshop, Logo, Banner and Social Media Design.",
-    duration: "3 Months",
-    slug: "graphic-designing",
-  },
-  {
-    icon: "📈",
-    title: "Digital Marketing",
-    description: "Learn SEO, Google Ads, Meta Ads and Social Media Marketing.",
-    duration: "3 Months",
-    slug: "digital-marketing",
-  },
-  {
-    icon: "👔",
-    title: "HR Professional Training",
-    description: "Learn Recruitment, Resume Screening, HR Operations and Payroll Basics.",
-    duration: "3 Months",
-    slug: "hr-training",
-  },
-  {
-    icon: "🖥️",
-    title: "Basic Computer Course",
-    description: "Learn Computer Fundamentals, MS Word, Excel, PowerPoint, Internet and Email.",
-    duration: "3 Months",
-    slug: "basic-computer",
-  },
-  {
-    icon: "🗣️",
-    title: "Spoken English Course",
-    description: "Improve English Speaking, Grammar, Vocabulary, Communication and Interview Skills.",
-    duration: "3 Months",
-    slug: "spoken-english",
-  },
+  { icon: Monitor, title: "Website Designing", text: "HTML, CSS, responsive layouts, UI/UX and Figma.", slug: "website-designing", tag: "Design" },
+  { icon: Code2, title: "Web Development", text: "Build modern websites with practical development skills.", slug: "web-development", tag: "Technology" },
+  { icon: Palette, title: "Graphic Designing", text: "Create impactful designs, branding and visual content.", slug: "graphic-designing", tag: "Creative" },
+  { icon: Megaphone, title: "Digital Marketing", text: "Learn SEO, social media, ads and digital growth.", slug: "digital-marketing", tag: "Marketing" },
+  { icon: BriefcaseBusiness, title: "HR Professional Training", text: "Understand recruitment, HR operations and workplace skills.", slug: "hr-training", tag: "Professional" },
+  { icon: Laptop, title: "Basic Computer Course", text: "Build confidence with essential computer applications.", slug: "basic-computer", tag: "Foundation" },
+  { icon: MessageCircle, title: "Spoken English", text: "Improve speaking, communication and interview confidence.", slug: "spoken-english", tag: "Communication" },
 ];
 
-const benefits = [
+const services = [
   {
-    icon: "🎯",
-    title: "Practical Training",
-    description: "Learn through practical exercises and real-world projects.",
-  },
-  {
-    icon: "👨‍🏫",
-    title: "Expert Guidance",
-    description: "Get guidance to understand your skills and career opportunities.",
-  },
-  {
-    icon: "💼",
-    title: "Career Focused",
-    description: "Develop skills that help you prepare for jobs and freelancing.",
-  },
-  {
-    icon: "🌐",
-    title: "Online Learning",
-    description: "Learn online with flexible access to training sessions.",
-  },
-  {
-    icon: "🤝",
-    title: "Free Career Counselling",
-    description: "Get initial career guidance without any counselling fee.",
-  },
-  {
-    icon: "🚀",
-    title: "Future Ready Skills",
-    description: "Explore modern digital skills and prepare for new opportunities.",
-  },
-];
-
-const processSteps = [
-  {
+    icon: GraduationCap,
     number: "01",
-    title: "Choose Your Course",
-    description: "Explore our courses and select the skills you want to learn.",
+    title: "Professional Skill Training",
+    text: "Career-focused training designed to turn concepts into practical, job-ready skills through guided learning and hands-on projects.",
+    points: ["Practical, structured lessons", "Projects and skill assessments", "Guidance from experienced trainers"]
   },
   {
+    icon: HeartHandshake,
     number: "02",
-    title: "Enquire & Connect",
-    description: "Contact our team to understand course details and batch options.",
-  },
-  {
-    number: "03",
-    title: "Start Training",
-    description: "Join online training sessions and learn through practical exercises.",
-  },
-  {
-    number: "04",
-    title: "Build Your Future",
-    description: "Complete your learning journey and prepare for career opportunities.",
-  },
+    title: "Career & Job Readiness Support",
+    text: "Get support to prepare for your next opportunity with a stronger portfolio, better communication and a confident professional approach.",
+    points: ["Resume and portfolio guidance", "Interview preparation", "Career direction and mentoring"]
+  }
+];
+
+const highlights = [
+  { icon: Award, value: "12+ Years", label: "Training experience" },
+  { icon: BookOpen, value: "7 Courses", label: "Career-focused programs" },
+  { icon: Users, value: "Practical", label: "Learning approach" },
+  { icon: TrendingUp, value: "Future Ready", label: "Skills for evolving careers" }
 ];
 
 function AcademyHome() {
   return (
-    <>
-      <main className="academy-home">
-        {/* Hero Section */}
-        <section className="academy-hero" id="academy-home">
-          <div className="academy-hero-content">
-            <span className="academy-tag">
-              LEARN • GROW • BUILD YOUR FUTURE
-            </span>
+    <div className="academy-home">
+      <main>
+        {/* HERO */}
+        <section className="ah-hero">
+          <div className="ah-hero-glow ah-glow-one" />
+          <div className="ah-hero-glow ah-glow-two" />
+          <div className="ah-container ah-hero-grid">
+            <div className="ah-hero-copy">
+              <span className="ah-eyebrow"><span /> AI ORBIT ACADEMY · LEARN. CREATE. GROW.</span>
+              <h1>Build Skills Today.<br /><em>Shape Your Future.</em></h1>
+              <p className="ah-hero-lead">
+                Learn practical digital and professional skills with expert guidance,
+                hands-on projects and career-focused training.
+              </p>
+              <div className="ah-hero-actions">
+                <Link to="/academy/courses" className="ah-btn ah-btn-orange">Explore Courses <ArrowRight size={18} /></Link>
+                <Link to="/academy/career-guidance" className="ah-btn ah-btn-glass">Career Guidance <ArrowRight size={18} /></Link>
+              </div>
+              <div className="ah-trust-line">
+                <span><CheckCircle2 size={16} /> Practical learning</span>
+                <span><CheckCircle2 size={16} /> Career-focused skills</span>
+              </div>
+            </div>
 
-            <h1>
-              Build Your Skills.
-              <br />
-              Shape Your <span>Future.</span>
-            </h1>
+            <div className="ah-hero-art" aria-label="Learning and career growth illustration">
+              <div className="ah-orbit ah-orbit-a" />
+              <div className="ah-orbit ah-orbit-b" />
+              <div className="ah-art-main">
+                <div className="ah-art-top"><span className="ah-live-dot" /> YOUR LEARNING JOURNEY</div>
+                <div className="ah-art-cap"><GraduationCap size={56} strokeWidth={1.5} /></div>
+                <h3>Skills that open doors.</h3>
+                <p>Learn • Practice • Grow</p>
+                <div className="ah-progress"><span /></div>
+                <div className="ah-progress-label"><span>Learning progress</span><b>100% commitment</b></div>
+              </div>
+              <div className="ah-float-card ah-float-top"><Code2 size={20} /><span><b>Digital Skills</b><small>Learn by doing</small></span></div>
+              <div className="ah-float-card ah-float-bottom"><Rocket size={20} /><span><b>Career Growth</b><small>Move forward</small></span></div>
+              <div className="ah-spark ah-spark-one">✦</div>
+              <div className="ah-spark ah-spark-two">✧</div>
+            </div>
+          </div>
+          <div className="ah-hero-bottom"><span>01</span><span className="ah-bottom-line" /><span>YOUR NEXT CHAPTER STARTS HERE</span></div>
+        </section>
 
-            <p>
-              Learn industry-ready skills, explore career opportunities,
-              and get expert guidance to achieve your professional goals.
-            </p>
+        {/* EXPERIENCE STRIP */}
+        <section className="ah-highlights">
+          <div className="ah-container ah-highlight-grid">
+            {highlights.map(({ icon: Icon, value, label }) => (
+              <div className="ah-highlight" key={value}>
+                <span className="ah-highlight-icon"><Icon size={22} /></span>
+                <span><strong>{value}</strong><small>{label}</small></span>
+              </div>
+            ))}
+          </div>
+        </section>
 
-            <div className="academy-hero-buttons">
-              <Link to="/academy/courses" className="academy-primary-btn">
-                Explore Courses
-              </Link>
-
-              <Link to="/academy/counselling" className="academy-secondary-btn">
-                Free Career Counselling
-              </Link>
+        {/* ABOUT */}
+        <section className="ah-section ah-about" id="about">
+          <div className="ah-container ah-about-grid">
+            <div className="ah-about-visual">
+              <div className="ah-about-panel">
+                <span className="ah-panel-kicker">EXPERIENCE THAT GUIDES YOU</span>
+                <div className="ah-years"><strong>12</strong><span>+</span></div>
+                <h3>Years of learning & training experience</h3>
+                <p>Helping learners build skills with clarity, practice and purpose.</p>
+                <div className="ah-panel-stamp"><Star size={15} fill="currentColor" /> LEARN WITH CONFIDENCE</div>
+              </div>
+              <div className="ah-about-mini"><Lightbulb size={21} /><span><b>Learn with purpose</b><small>Skills for real opportunities</small></span></div>
+            </div>
+            <div className="ah-section-copy">
+              <span className="ah-section-label">ABOUT AI ORBIT ACADEMY</span>
+              <h2>More than a course.<br /><em>A step towards your future.</em></h2>
+              <p>
+                AI Orbit Academy is a skill-development learning platform focused on
+                helping students, beginners and working professionals grow with
+                practical knowledge. Our programs cover technology, design,
+                marketing and essential professional skills.
+              </p>
+              <p>
+                With 12+ years of training experience across our course areas, we
+                believe learning should be clear, hands-on and connected to real
+                career goals—not limited to theory.
+              </p>
+              <Link to="/academy/career-guidance" className="ah-text-link">Discover your career path <ArrowRight size={17} /></Link>
             </div>
           </div>
         </section>
 
-        {/* Introduction */}
-        <section className="academy-intro">
-          <h2>Welcome to AI Orbit Academy</h2>
-          <p>
-            We help students and professionals learn practical skills,
-            understand career opportunities, and prepare for a better future.
-          </p>
+        {/* SERVICES */}
+        <section className="ah-section ah-services" id="services">
+          <div className="ah-container">
+            <div className="ah-section-heading">
+              <span className="ah-section-label">WHAT WE OFFER</span>
+              <h2>Training that takes you <em>forward.</em></h2>
+              <p>Two connected services to help you learn new skills and prepare for your next step.</p>
+            </div>
+            <div className="ah-service-grid">
+              {services.map(({ icon: Icon, number, title, text, points }) => (
+                <article className="ah-service-card" key={number}>
+                  <div className="ah-service-top"><span className="ah-service-icon"><Icon size={27} /></span><span className="ah-service-number">{number}</span></div>
+                  <h3>{title}</h3>
+                  <p>{text}</p>
+                  <ul>{points.map(point => <li key={point}><CheckCircle2 size={16} />{point}</li>)}</ul>
+                  <Link to="/academy/career-guidance" className="ah-card-link">Know more <ArrowRight size={17} /></Link>
+                </article>
+              ))}
+            </div>
+          </div>
         </section>
 
-        {/* Popular Courses */}
-        <section className="academy-courses" id="courses">
-          <div className="academy-section-heading">
-            <span>OUR TRAINING PROGRAMS</span>
-            <h2>Explore Our Popular Courses</h2>
-            <p>
-              Learn practical skills and prepare yourself for exciting career
-              opportunities.
-            </p>
-          </div>
-
-          <div className="academy-course-grid">
-            {courses.map((course) => (
-              <article className="academy-course-card" key={course.slug}>
-                <div className="course-icon" aria-hidden="true">
-                  {course.icon}
-                </div>
-
-                <h3>{course.title}</h3>
-                <p>{course.description}</p>
-
-                <span>Duration: {course.duration}</span>
-
-                <Link to={`/academy/courses/${course.slug}`}>
-                  Explore Course <span aria-hidden="true">→</span>
+        {/* COURSES */}
+        <section className="ah-section ah-courses" id="courses">
+          <div className="ah-container">
+            <div className="ah-courses-heading">
+              <div><span className="ah-section-label">EXPLORE OUR PROGRAMS</span><h2>Find the skill that <em>fits you.</em></h2><p>Choose a learning path and start building your confidence.</p></div>
+              <Link to="/academy/courses" className="ah-btn ah-btn-dark">View All Courses <ArrowRight size={17} /></Link>
+            </div>
+            <div className="ah-course-grid">
+              {courses.map(({ icon: Icon, title, text, slug, tag }) => (
+                <Link to={`/academy/courses/${slug}`} className="ah-course-card" key={slug}>
+                  <div className="ah-course-card-top"><span className="ah-course-icon"><Icon size={23} /></span><span className="ah-course-tag">{tag}</span></div>
+                  <h3>{title}</h3>
+                  <p>{text}</p>
+                  <span className="ah-course-link">Explore course <ArrowRight size={16} /></span>
                 </Link>
-              </article>
-            ))}
+              ))}
+            </div>
           </div>
         </section>
 
-        {/* Why Choose Us */}
-        <section className="academy-why">
-          <div className="academy-section-heading">
-            <span>WHY CHOOSE AI ORBIT ACADEMY</span>
-            <h2>Learn Skills That Build Your Future</h2>
-            <p>
-              Our focus is on practical learning, career development and
-              real-world skills.
-            </p>
-          </div>
-
-          <div className="academy-why-grid">
-            {benefits.map((benefit) => (
-              <article className="academy-why-card" key={benefit.title}>
-                <div className="why-icon" aria-hidden="true">
-                  {benefit.icon}
-                </div>
-                <h3>{benefit.title}</h3>
-                <p>{benefit.description}</p>
-              </article>
-            ))}
+        {/* MISSION / VISION */}
+        <section className="ah-section ah-purpose">
+          <div className="ah-container">
+            <div className="ah-section-heading ah-purpose-heading">
+              <span className="ah-section-label">OUR PURPOSE</span>
+              <h2>Learning with a <em>clear direction.</em></h2>
+              <p>We want every learner to see a path from their first lesson to their next opportunity.</p>
+            </div>
+            <div className="ah-purpose-grid">
+              <article className="ah-purpose-card ah-mission"><span className="ah-purpose-icon"><Target size={26} /></span><span className="ah-purpose-overline">OUR MISSION</span><h3>Make practical learning accessible.</h3><p>Our mission is to provide accessible, relevant and practical education that builds confidence, strengthens professional abilities and helps learners prepare for real-world opportunities.</p></article>
+              <article className="ah-purpose-card ah-vision"><span className="ah-purpose-icon"><Globe size={26} /></span><span className="ah-purpose-overline">OUR VISION</span><h3>Empower a future-ready generation.</h3><p>Our vision is to become a trusted learning destination where people can continuously develop their skills, adapt to change and create meaningful career opportunities.</p></article>
+            </div>
           </div>
         </section>
 
-        {/* Services */}
-        <section className="academy-services">
-          <article className="academy-service-card">
-            <h3>Professional Courses</h3>
-            <p>Learn practical skills through structured online training.</p>
-          </article>
-
-          <article className="academy-service-card">
-            <h3>Career Guidance</h3>
-            <p>Understand your interests and explore suitable career paths.</p>
-          </article>
-
-          <article className="academy-service-card">
-            <h3>Student Counselling</h3>
-            <p>Get free guidance for your education and career decisions.</p>
-          </article>
-        </section>
-
-        {/* Learning Process */}
-        <section className="academy-process">
-          <div className="academy-section-heading">
-            <span>YOUR LEARNING JOURNEY</span>
-            <h2>Start Learning in 4 Simple Steps</h2>
-            <p>
-              A simple and guided process to help you start your learning
-              journey.
-            </p>
-          </div>
-
-          <div className="academy-process-grid">
-            {processSteps.map((step) => (
-              <article className="academy-process-card" key={step.number}>
-                <div className="process-number">{step.number}</div>
-                <h3>{step.title}</h3>
-                <p>{step.description}</p>
-              </article>
-            ))}
+        {/* CTA */}
+        <section className="ah-cta">
+          <div className="ah-container ah-cta-inner">
+            <div><span className="ah-section-label">YOUR FUTURE IS A SKILL AWAY</span><h2>Ready to take your<br /><em>next big step?</em></h2><p>Explore our courses and find the right place to begin.</p></div>
+            <div className="ah-cta-actions"><Link to="/academy/courses" className="ah-btn ah-btn-orange">Start Learning <ArrowRight size={18} /></Link><a href="https://wa.me/918512074075" target="_blank" rel="noreferrer" className="ah-btn ah-btn-outline"><MessageCircle size={18} /> Talk to Our Team</a></div>
           </div>
         </section>
       </main>
-    </>
+    </div>
   );
 }
 

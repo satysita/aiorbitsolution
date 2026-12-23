@@ -113,59 +113,88 @@ function CareerGuidance() {
             <div className="cg-hero-copy">
               <span className="cg-eyebrow">
                 <span className="cg-eyebrow-dot" />
-                LEARN • GROW • BUILD YOUR FUTURE
+                AI ORBIT ACADEMY <span className="cg-eyebrow-divider">|</span> CAREER GUIDANCE
               </span>
               <h1>
-                Build Your Skills.
+                Your Skills. Your Career.
                 <br />
-                Shape Your <span>Future.</span>
+                <span>Your Future.</span>
               </h1>
+              <h2 className="cg-hero-subheading">
+                Turn Your Learning Into Opportunities.
+              </h2>
               <p>
-                Find a learning direction that matches your interests. Explore
-                practical courses, understand career possibilities and take
-                your next step with confidence.
+                Learn practical, job-ready skills with expert guidance, hands-on
+                projects and a clear career roadmap. Whether you are a student,
+                beginner or working professional, discover the right learning
+                path and take confident steps towards your career goals.
               </p>
+              <ul className="cg-benefit-list">
+                <li><span aria-hidden="true">✓</span> Practical, Skill-Based Training</li>
+                <li><span aria-hidden="true">✓</span> Career-Focused Learning Paths</li>
+                <li><span aria-hidden="true">✓</span> Personalised Career Guidance</li>
+              </ul>
               <div className="cg-hero-actions">
-                <a className="cg-button cg-button-primary" href="#career-paths">
-                  Explore Courses <span aria-hidden="true">↗</span>
-                </a>
-                <a
-                  className="cg-button cg-button-light"
-                  href={whatsappLink}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Free Career Counselling
-                </a>
-              </div>
-              <div className="cg-hero-note">
-                <span className="cg-note-check">✓</span>
-                A clear starting point for your learning journey
+                <Link className="cg-button cg-button-primary" to="/academy/courses">
+                  Explore Courses <span aria-hidden="true">→</span>
+                </Link>
+                <Link className="cg-button cg-button-light" to="/academy/inquiry">
+                  Get Free Career Guidance
+                </Link>
               </div>
             </div>
 
-            <div className="cg-hero-visual" aria-label="Career growth roadmap illustration">
-              <div className="cg-orbit orbit-outer" />
-              <div className="cg-orbit orbit-inner" />
-              <div className="cg-visual-center">
-                <div className="cg-visual-icon">↗</div>
-                <strong>Your Next Chapter</strong>
-                <span>Starts with one skill</span>
+            <div className="cg-hero-visual" role="img" aria-label="Career growth roadmap: discover, learn, build, and grow">
+              <div className="cg-roadmap-board">
+                <div className="cg-roadmap-heading">
+                  <span className="cg-roadmap-heading-icon" aria-hidden="true">↗</span>
+                  <div>
+                    <strong>A guided path forward</strong>
+                    <span>Explore <i>•</i> Learn <i>•</i> Grow</span>
+                  </div>
+                </div>
+                <svg className="cg-roadmap-connectors" viewBox="0 0 500 470" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M125 175 H375 C397 175 397 198 397 220 V340 C397 362 375 362 375 362 H125" />
+                  <circle cx="125" cy="175" r="6" />
+                  <circle cx="375" cy="175" r="6" />
+                  <circle cx="375" cy="362" r="6" />
+                  <circle cx="125" cy="362" r="6" />
+                </svg>
+                <div className="cg-roadmap-grid">
+                  <article className="cg-roadmap-card cg-roadmap-discover">
+                    <span className="cg-roadmap-step">01 <span>DISCOVER</span></span>
+                    <span className="cg-roadmap-icon" aria-hidden="true">✦</span>
+                    <h3>Discover</h3>
+                    <p>Identify interests and strengths.</p>
+                  </article>
+                  <article className="cg-roadmap-card cg-roadmap-learn">
+                    <span className="cg-roadmap-step">02 <span>LEARN</span></span>
+                    <span className="cg-roadmap-icon" aria-hidden="true">⌘</span>
+                    <h3>Learn</h3>
+                    <p>Develop industry-relevant skills.</p>
+                  </article>
+                  <article className="cg-roadmap-card cg-roadmap-build">
+                    <span className="cg-roadmap-step">03 <span>BUILD</span></span>
+                    <span className="cg-roadmap-icon" aria-hidden="true">▧</span>
+                    <h3>Build</h3>
+                    <p>Create practical projects and portfolio.</p>
+                  </article>
+                  <article className="cg-roadmap-card cg-roadmap-grow">
+                    <span className="cg-roadmap-step">04 <span>GROW</span></span>
+                    <span className="cg-roadmap-icon" aria-hidden="true">↗</span>
+                    <h3>Grow</h3>
+                    <p>Prepare for career opportunities.</p>
+                  </article>
+                </div>
               </div>
-              <div className="cg-float-card cg-float-top">
-                <span className="cg-float-symbol">✦</span>
-                <div><b>Discover</b><small>Your interests</small></div>
+              <div className="cg-journey-float">
+                <span className="cg-journey-float-mark" aria-hidden="true">✦</span>
+                <div><strong>Your Career Journey</strong><span>Learn • Practice • Grow</span></div>
               </div>
-              <div className="cg-float-card cg-float-right">
-                <span className="cg-float-symbol">⌘</span>
-                <div><b>Develop</b><small>Practical skills</small></div>
+              <div className="cg-skills-float">
+                <span aria-hidden="true">✓</span>
+                <strong>Start with the right skills</strong>
               </div>
-              <div className="cg-float-card cg-float-bottom">
-                <span className="cg-float-symbol">↑</span>
-                <div><b>Move forward</b><small>One step at a time</small></div>
-              </div>
-              <span className="cg-visual-spark spark-one">✧</span>
-              <span className="cg-visual-spark spark-two">✦</span>
             </div>
           </div>
         </section>

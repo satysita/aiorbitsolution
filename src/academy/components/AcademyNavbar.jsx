@@ -14,7 +14,8 @@ function AcademyNavbar() {
         </div>
 
         <div className="academy-menu">
-          <Link to="/">Home</Link>
+          <Link to="/">Main Home</Link>
+          <Link to="/academy">Home</Link>
           <Link to="/academy/courses">Courses</Link>
           <Link to="/academy/career-guidance">Career Guidance</Link>
           <button type="button" className="academy-menu-button" onClick={openInquiry}>
