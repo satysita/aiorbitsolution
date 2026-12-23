@@ -1,0 +1,7 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home4/aiorbits/public_html
+    - test -f dist/index.html || { echo "Deployment aborted - dist/index.html is missing."; exit 1; }
+    - /bin/mkdir -p "$DEPLOYPATH"
+    - cd dist && /usr/bin/find . -type f ! -name '.htaccess' ! -name 'robots.txt' ! -name 'sitemap.xml' -exec /bin/cp --parents -f {} "$DEPLOYPATH" \;
